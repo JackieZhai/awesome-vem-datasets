@@ -7,30 +7,131 @@
 
 ## 2026
 
-### Berg *et al.*
-[Sexual Dimorphism in the Complete Drosophila Male Central Nervous System Connectome](https://www.cell.com/cell/fulltext/S0092-8674(26)00942-6) <sup><i>Cell</i>; published version of the 2025 preprint (Male CNS)</sup>
+### Zhang *et al.*
+[Sexually Dimorphic Circuits for Reproductive Control in the Drosophila Nerve Cord](https://doi.org/10.64898/2026.12.18.775035) <sup>preprint; FAbG</sup>
 
-### Bates *et al.*
-[Distributed Control Circuits across a Brain-and-Cord Connectome](https://doi.org/10.1038/s41586-026-10735-w) <sup><i>Nature</i>; published version of the 2025 preprint (BANC)</sup>
+### Guo *et al.*
+[vEM-Bench: An End-to-end Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions](https://arxiv.org/abs/2612.12808) <sup>preprint</sup>
 
-### Zheng *et al.*
-[Hippocampal CA3 Connectomics Reveals a Gradient of Mossy Fiber Inputs and Selective Feedforward Inhibition onto Pyramidal Cells](https://doi.org/10.1038/s41593-026-02388-9) <sup><i>Nature Neuroscience</i>; mouse CA3</sup>
+### Azatian *et al.*
+[Dense Core Vesicles Map Neuropeptide Signaling across the Fly Brain-and-cord](https://doi.org/10.64898/2026.11.30.770294) <sup>preprint; dense core vesicles</sup>
+
+### Du *et al.*
+[Nanoscale Architecture of Malaria Sporozoite Formation](https://doi.org/10.64898/2026.11.24.768957) <sup>preprint; Malaria Oocysts</sup>
+
+### Liu *et al.*
+[MitoEM 2.0: A Benchmark for Challenging 3D Mitochondria Instance Segmentation from EM Images](https://doi.org/10.1038/s41597-026-07731-0) <sup><i>Scientific Data</i>; published version of the 2025 preprint</sup>
+
+### Randel *et al.*
+[Brain-wide Activity Imaging with Electron Microscopy Reveals a Distributed Brain Network for Processing Threatening Somatosensory Stimuli](https://doi.org/10.1016/j.cub.2026.10.020) <sup><i>Current Biology</i>; Larva1099 (activity + EM)</sup>
+
+### Shi *et al.*
+[A Medial Entorhinal Connectome Reveals Compartmentalized Microcircuit Architecture](https://doi.org/10.64898/2026.10.28.762527) <sup>preprint; MEC (Shi)</sup>
+
+### Bottone *et al.*
+[3D Reconstruction of Nanoparticle Distribution in Tumor Spheroids with Volume Electron Microscopy](https://doi.org/10.1002/smll.75947) <sup><i>Small</i>; FaDu Tumor Spheroid</sup>
+
+### Leprich *et al.*
+[A Bacterial Endosymbiont with a Highly Reduced Genome Forms Extensive Membrane Contact Sites with Host Organelles](https://doi.org/10.64898/2026.10.06.757092) <sup>preprint; Mealybug Bacteriocyte</sup>
+
+### Monaco *et al.*
+[Volume Electron Microscopy Reveals Oligodendrocyte Axon Selection Patterns and Spatial Assembly of Myelin and Nodes](https://doi.org/10.1016/j.isci.2026.117773) <sup><i>iScience</i>; Rat S1 L6 (Cal&igrave;)</sup>
+
+### Mohinta *et al.*
+[The Female Larval Fly CNS Connectome: First Draft](https://doi.org/10.64898/2026.09.28.754924) <sup>preprint; Octo (larval CNS)</sup>
+
+### Xiang *et al.*
+[Cell Type-resolved Connectomic Reconstruction of the Spinal Dorsal Horn Reveals Sensory Neuron Synaptic Organization and Modality-specific Inhibition](https://doi.org/10.64898/2026.09.27.754691) <sup>preprint; dSC1 (Spinal Dorsal Horn)</sup>
+
+### Montaño Crespo *et al.*
+[Fine Ultrastructural Organization of Glomerular Neuropil in the Developing Zebrafish Olfactory Bulb](https://doi.org/10.64898/2026.09.18.752720) <sup>preprint; Developing Zebrafish OB</sup>
+
+### Chen *et al.*
+[SkelEM: Training-Signal Decoupling of Skeleton and Diffusion for Self-supervised Axial Super-Resolution in Volume Microscopy](https://doi.org/10.1007/978-3-032-37574-2_2) <sup><i>ECCV 2026</i>; BRAVE-ASR</sup>
+
+### Bao *et al.*
+[Recurrent Synapses between CO<sub>2</sub>-sensitive Olfactory Sensory Neurons Enable Robust CO<sub>2</sub> Detection in Aedes aegypti Mosquitoes](https://doi.org/10.1371/journal.pbio.3003959) <sup><i>PLOS Biology</i>; mosquito antennal lobe</sup>
+
+### Uwizeye *et al.*
+[A Morphology-driven Workflow to Decipher 3D Electron Microscopy Segmentation in Diatoms](https://doi.org/10.1016/j.crmeth.2026.101594) <sup><i>Cell Reports Methods</i>; diatom organelles</sup>
+
+### Kuwajima *et al.*
+[Synaptopodin KO Rat for Assessing the Dendritic Spine Apparatus and Axonal Cisternal Organelle in Synaptic Plasticity, Development, and Behavior](https://doi.org/10.1371/journal.pone.0355625) <sup><i>PLOS One</i>; Synaptopodin KO Rat CA1</sup>
 
 ### Perks *et al.*
 [Connectome Analysis of a Cerebellum-like Circuit for Sensory Prediction](https://doi.org/10.1038/s41586-026-10690-6) <sup><i>Nature</i>; electric fish electrosensory lobe</sup>
 
-### Bao *et al.*
-[Recurrent Synapses between CO<sub>2</sub>-sensitive Olfactory Sensory Neurons Enable Robust CO<sub>2</sub> Detection in Aedes aegypti Mosquitoes](https://doi.org/10.1371/journal.pbio.3003959) <sup><i>PLOS Biology</i>; mosquito antennal lobe</sup>
+### Berg *et al.*
+[Sexual Dimorphism in the Complete Drosophila Male Central Nervous System Connectome](https://doi.org/10.1016/j.cell.2026.08.015) <sup><i>Cell</i>; published version of the 2025 preprint (Male CNS)</sup>
+
+### Kim *et al.*
+[Approaching a Connectome of the Human Foveal Retina](https://doi.org/10.1073/pnas.2603286123) <sup><i>PNAS</i>; Human Fovea (HFseg1)</sup>
+
+### Philipp *et al.*
+[3D Electron Microscopy Reveals Diverse Chromosome Morphologies across Dinoflagellate Species](https://doi.org/10.64898/2026.08.10.743404) <sup>preprint; Dinoflagellate Nuclei</sup>
+
+### Zheng *et al.*
+[Hippocampal CA3 Connectomics Reveals a Gradient of Mossy Fiber Inputs and Selective Feedforward Inhibition onto Pyramidal Cells](https://doi.org/10.1038/s41593-026-02388-9) <sup><i>Nature Neuroscience</i>; mouse CA3</sup>
+
+### Chen *et al.*
+[Volumetric Denoising Enables High-throughput Volume Electron Microscopy and Efficient Downstream Analysis](https://doi.org/10.1016/j.crmeth.2026.101543) <sup><i>Cell Reports Methods</i>; vEM denoising pairs</sup>
+
+### Han *et al.*
+[Comparative Connectomics of Parasite Esophagus Suggests Evolutionary Simplification of a Nervous System](https://doi.org/10.64898/2026.07.28.741281) <sup>preprint; Heterodera Esophagus</sup>
+
+### Sayre *et al.*
+[Deep Conservation of Head Direction Circuits in Bees, Ants and Flies](https://doi.org/10.64898/2026.07.26.740564) <sup>preprint; Bee and Ant Head Direction</sup>
+
+### Vijayakumaran *et al.*
+[3D Nanoscale Reconstruction of Human Airway Multiciliogenesis Reveals Cellular Architecture Remodeling and Cilia-mitochondria Link via Rootlets](https://doi.org/10.1016/j.celrep.2026.117714) <sup><i>Cell Reports</i>; Human Airway Epithelium</sup>
+
+### Mönig *et al.*
+[Deep Anatomical and Ultrastructural Classification of Neurons in the Zebrafish Olfactory Bulb](https://doi.org/10.7554/eLife.112715) <sup><i>eLife</i> reviewed preprint; Adult Zebrafish OB</sup>
+
+### Shahidi.
+[Full Body vEM Stack of the 2-day-old Platynereis dumerilii Larva](https://doi.org/10.6019/EMPIAR-13714) <sup><i>EMPIAR</i>; data record</sup>
+
+### Meirovitch *et al.*
+[Connectomic Evidence That Ordered Activity Drives Neuromuscular Network Formation](https://doi.org/10.1038/s41593-026-02344-7) <sup><i>Nature Neuroscience</i>; Neuromuscular Connectome (P0)</sup>
+
+### Brown *et al.*
+[ConnectomeBench2: A Unified Benchmark for Automated Connectomic Proofreading](https://arxiv.org/abs/2606.21116) <sup>NeurIPS 2026</sup>
+
+### Bates *et al.*
+[Distributed Control Circuits across a Brain-and-Cord Connectome](https://doi.org/10.1038/s41586-026-10735-w) <sup><i>Nature</i>; published version of the 2025 preprint (BANC)</sup>
+
+### Ströh *et al.*
+[Eyewire II – A Connectomic Resource for Resolving Cell Types and Circuits of the Mouse Retina](https://doi.org/10.64898/2026.05.28.727403) <sup>preprint; Eyewire II</sup>
+
+### Zhang *et al.*
+[Masked Image Modeling for Generalizable Organelle Segmentation in Volume EM](https://doi.org/10.1109/TMI.2026.3667612) <sup><i>IEEE Transactions on Medical Imaging</i>; OrgMIM, IsoOrg-1K</sup>
+
+### Park *et al.*
+[Synchronous Climbing Fiber Activity Enables Instructive Signaling for Cerebellar Learning Through Modulation of Disinhibitory Circuits](https://doi.org/10.1038/s41593-026-02268-2) <sup><i>Nature Neuroscience</i>; Cerebellum (Park)</sup>
+
+### Vanderleest *and* Arboleda-Velasquez
+[3D Ultrastructural Segmentation of Human Microvasculature Reveals New Insights in Pericyte-endothelial Cell Interactions](https://doi.org/10.3389/fcell.2026.1788958) <sup><i>Frontiers in Cell and Developmental Biology</i>; H01 microvasculature</sup>
+
+### Medina *et al.*
+[DRIFT-EM Enables Direct Wafer Retrieval of Ultrathin Serial Sections for Large-volume Electron Microscopy](https://doi.org/10.1016/j.crmeth.2026.101429) <sup><i>Cell Reports Methods</i>; DRIFT-EM</sup>
+
+### Lu *et al.*
+[Probing Molecular Diversity and Ultrastructure of Brain Cells with Fluorescent Aptamers](https://doi.org/10.1038/s41467-026-72180-7) <sup><i>Nature Communications</i>; Aptamer vCLEM</sup>
+
+### Xing *et al.*
+[Multiscale Volume Electron Microscopy of the Human Liver Maps Vascular-cellular Architecture, Organelle Dynamics and Inter-organelle Communication](https://doi.org/10.64898/2026.04.22.719970) <sup>preprint; Human Liver</sup>
+
+### Bhardwaj *et al.*
+[NucleoNet and DropNet: Generalist Deep Learning Models for Instance Segmentation of Nuclei and Lipid Droplets from Electron Microscopy Images](https://doi.org/10.64898/2026.04.02.713930) <sup>preprint; NucleoNet, DropNet</sup>
 
 ### Ferraioli *et al.*
 [The 3D Architecture of the Ctenophore Aboral Organ and the Evolution of Complex Integrative Centers in Animals](https://doi.org/10.1126/sciadv.aea8399) <sup><i>Science Advances</i>; ctenophore</sup>
 
 ### Gillet *et al.*
-[A Multi-resolution Imaging and Analysis Pipeline for Comparative Circuit Reconstruction in Insects](https://doi.org/10.64898/2026.02.25.708065) <sup>preprint; central complex of six insect species</sup>
+[A Multi-resolution Imaging and Analysis Pipeline for Comparative Circuit Reconstruction in Insects](https://doi.org/10.7554/eLife.110789) <sup><i>eLife</i> reviewed preprint; central complex of six insect species</sup>
 
 ### Pedigo *et al.*
 [A Quantitative Census of Millions of Postsynaptic Structures in a Large Electron Microscopy Volume of Mouse Visual Cortex](https://doi.org/10.64898/2026.02.19.706834) <sup>preprint; MICrONS</sup>
-
 
 ## 2025
 
@@ -56,10 +157,10 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 [Comparative Connectomics of Two Distantly Related Nematode Species Reveals Patterns of Nervous System Evolution](https://doi.org/10.1126/science.adx2143) <sup><i>Science</i>; Pristionchus vs. C. elegans</sup>
 
 ### Jokura *et al.*
-[Neural Connectome of the Ctenophore Statocyst](https://doi.org/10.7554/eLife.108420) <sup><i>eLife</i></sup>
+[Neural Connectome of the Ctenophore Statocyst](https://doi.org/10.7554/eLife.108420) <sup><i>eLife</i>; version of record 2026</sup>
 
 ### Zhang *et al.*
-[Ultrastructural Reconstruction of the Endodermal Nerve Net of Hydra vulgaris](https://www.cell.com/current-biology/abstract/S0960-9822(25)01309-0) <sup><i>Current Biology</i></sup>
+[Ultrastructural Reconstruction of the Endodermal Nerve Net of Hydra vulgaris](https://doi.org/10.1016/j.cub.2025.10.001) <sup><i>Current Biology</i></sup>
 
 ### Makarova *et al.*
 [The First Complete 3D Reconstruction and Morphofunctional Mapping of an Insect Eye](https://doi.org/10.7554/eLife.103247) <sup><i>eLife</i>; Megaphragma</sup>
@@ -73,29 +174,86 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Grasso *et al.*
 [Connectomic Traces of Hebbian Plasticity in the Entorhinal-Hippocampal System](https://doi.org/10.1101/2025.04.07.647631) <sup>preprint</sup>
 
-### Fish1 Consortium (Lichtman / Engert / Google).
-[A Connectomic Resource for Neural Cataloguing and Circuit Dissection of the Larval Zebrafish Brain](https://doi.org/10.1101/2025.06.10.658982) <sup>preprint (Fish1)</sup>
+### Petkova *et al.*
+[A Connectomic Resource for Neural Cataloguing and Circuit Dissection of the Larval Zebrafish Brain](https://doi.org/10.1101/2025.06.10.658982) <sup>preprint (Fish1); Lichtman and Engert labs with Google</sup>
 
-### ION-CAS.
-[Multiplexed Neuromodulatory-type-annotated Whole-brain EM-reconstruction of Larval Zebrafish](https://doi.org/10.1101/2025.06.12.659365) <sup>preprint (Fish-X); Institute of Neuroscience, Chinese Academy of Sciences</sup>
+### Li *et al.*
+[Multi-level Broad-yet-sparse Input Organization of LC-NE Neurons Revealed by Multiplexed Whole-brain EM Reconstruction](https://doi.org/10.1101/2025.06.12.659365) <sup>preprint (Fish-X); first posted as &ldquo;Multiplexed Neuromodulatory-type-annotated Whole-brain EM-reconstruction of Larval Zebrafish&rdquo;; Institute of Neuroscience and Institute of Automation, Chinese Academy of Sciences</sup>
 
 ### Boulanger-Weill *et al.*
-[Correlative Light and Electron Microscopy Reveals the Fine Circuit Structure underlying Evidence Accumulation in Larval Zebrafish](https://doi.org/10.1101/2025.03.14.643363) <sup>preprint</sup>
+[Correlative Light and Electron Microscopy Identifies Circuit Motifs underlying Processing of Noisy Visual Motion in Larval Zebrafish](https://doi.org/10.1101/2025.03.14.643363) <sup>preprint (Fish1.5)</sup>
 
 ### Glausier *et al.*
-[Volume Electron Microscopy Reveals 3D Synaptic Nanoarchitecture in Postmortem Human Prefrontal Cortex](https://www.cell.com/iscience/fulltext/S2589-0042(25)01008-9) <sup><i>iScience</i>; human DLPFC</sup>
+[Volume Electron Microscopy Reveals 3D Synaptic Nanoarchitecture in Postmortem Human Prefrontal Cortex](https://doi.org/10.1016/j.isci.2025.112747) <sup><i>iScience</i>; human DLPFC</sup>
 
 ### Plaza-Alonso *et al.*
 [Volume Electron Microscopy Reveals Unique Laminar Synaptic Characteristics in the Human Entorhinal Cortex](https://doi.org/10.7554/eLife.96144) <sup>human MEC</sup>
-
-### Liu *et al.*
-[MitoEM 2.0: A Benchmark for Challenging 3D Mitochondria Instance Segmentation from EM Images](https://doi.org/10.1101/2025.11.12.687478) <sup>preprint</sup>
 
 ### Brown *et al.*
 [ConnectomeBench: Can LLMs Proofread the Connectome?](https://arxiv.org/abs/2511.05542) <sup>NeurIPS 2025</sup>
 
 ### Muth *et al.*
 [SynapseNet: Deep Learning for Automatic Synapse Reconstruction](https://doi.org/10.1091/mbc.E24-11-0519) <sup><i>Molecular Biology of the Cell</i>; electron tomography</sup>
+
+### Wan *et al.*
+[TriSAM: Tri-Plane SAM for Zero-shot Cortical Blood Vessel Segmentation in VEM Images](https://doi.org/10.1109/JBHI.2025.3577625) <sup><i>IEEE Journal of Biomedical and Health Informatics</i>; BvEM</sup>
+
+### Roberts *et al.*
+[Cross-species Comparative Connectomics Reveals the Evolution of an Olfactory Circuit](https://doi.org/10.1101/2025.06.11.659158) <sup>preprint; D. erecta larval brain</sup>
+
+### Choy *et al.*
+[Population-level Morphological Analysis of Paired CO2- and Odor-sensing Olfactory Neurons in D. melanogaster via Volume Electron Microscopy](https://doi.org/10.7554/eLife.106389) <sup><i>eLife</i>; Fly Antenna</sup>
+
+### Charara *et al.*
+[Morphological Specializations of Mosquito CO2-sensing Olfactory Receptor Neurons](https://doi.org/10.1073/pnas.2514666122) <sup><i>PNAS</i>; Aedes Maxillary Palp</sup>
+
+### Gruber *et al.*
+[The Unique Synaptic Circuitry of Specialized Olfactory Glomeruli in Drosophila melanogaster](https://doi.org/10.7554/eLife.88824) <sup><i>eLife</i>; Antennal Lobe Glomeruli (DA2, DL5)</sup>
+
+### Guder *et al.*
+[Horizontal Cell Connectivity in the Anchovy Retina—a 3D Electron Microscopic Study](https://doi.org/10.1186/s12915-025-02242-7) <sup><i>BMC Biology</i>; Anchovy Retina</sup>
+
+### Uytiepo *et al.*
+[Synaptic Architecture of a Memory Engram in the Mouse Hippocampus](https://doi.org/10.1126/science.ado8316) <sup><i>Science</i>; CA1 Engram</sup>
+
+### Chen *et al.*
+[Lamellar Schwann Cells in the Pacinian Corpuscle Potentiate Vibration Perception](https://doi.org/10.1126/sciadv.adt5110) <sup><i>Science Advances</i>; Pacinian Corpuscle</sup>
+
+### Marshak *et al.*
+[Amacrine Cell Inputs to OFF Midget Ganglion Cells in Macaque Retina](https://doi.org/10.1113/JP288411) <sup><i>The Journal of Physiology</i>; Macaque Inner Retina (TemporalMonkey2)</sup>
+
+### Benoit *et al.*
+[Astrocytes Functionally Integrate Multiple Synapses via Specialized Leaflet Domains](https://doi.org/10.1016/j.cell.2025.08.036) <sup><i>Cell</i>; Dentate Astrocyte Leaflets</sup>
+
+### Meirovitch *et al.*
+[SmartEM: Machine Learning-guided Electron Microscopy](https://doi.org/10.1038/s41592-025-02929-3) <sup><i>Nature Methods</i>; SmartEM</sup>
+
+### McCracken *et al.*
+[Mistargeted Retinal Axons Induce a Synaptically Independent Subcircuit in the Visual Thalamus of Albino Mice](https://doi.org/10.7554/eLife.100990) <sup><i>eLife</i>; Albino dLGN</sup>
+
+### Karagulyan *et al.*
+[Probing the Role of Synaptic Adhesion Molecule RTN4RL2 in Setting Up Cochlear Connectivity](https://doi.org/10.7554/eLife.103481) <sup><i>eLife</i>; Cochlea RTN4RL2</sup>
+
+### Zhang *et al.*
+[S-cone-specific Circuitry in the Outer Plexiform Layer of a Cone-dominant Mammal](https://doi.org/10.1073/pnas.2504954122) <sup><i>PNAS</i>; Ground Squirrel OPL</sup>
+
+### Dhanyasi *et al.*
+[Developmental Connectomics of the Mouse Cerebellum](https://doi.org/10.1101/2025.09.15.676403) <sup>preprint; Developing Cerebellum (Dhanyasi)</sup>
+
+### Yu *et al.*
+[EMCF Ecosystem: Towards Pretrained Foundation Model for Electron Microscopy Image Analysis](https://doi.org/10.64898/2025.12.09.693109) <sup>preprint; EMCFD</sup>
+
+### Gu *et al.*
+[Frenet&ndash;Serret Frame-based Decomposition for Part Segmentation of 3-D Curvilinear Structures](https://doi.org/10.1109/TMI.2025.3589543) <sup><i>IEEE Transactions on Medical Imaging</i>; DenSpineEM</sup>
+
+### Jiang *et al.*
+[Efficient Cell-wide Mapping of Mitochondria in Electron Microscopic Volumes Using webKnossos](https://doi.org/10.1016/j.crmeth.2025.100989) <sup><i>Cell Reports Methods</i>; Mitochondria Maps (webKnossos)</sup>
+
+### Krentzel *et al.*
+[CLEM-Reg: An Automated Point Cloud-based Registration Algorithm for Volume Correlative Light and Electron Microscopy](https://doi.org/10.1038/s41592-025-02794-0) <sup><i>Nature Methods</i>; HeLa Volume CLEM (CLEM-Reg)</sup>
+
+### Evers *et al.*
+[Comparative 3D Ultrastructure of Plasmodium Falciparum Gametocytes](https://doi.org/10.1038/s41467-024-55413-5) <sup><i>Nature Communications</i>; P. falciparum gametocytes</sup>
 
 
 ## 2024
@@ -123,13 +281,13 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 [Volume Electron Microscopy Analysis of Synapses in Primary Regions of the Human Cerebral Cortex](https://doi.org/10.1093/cercor/bhae312) <sup>human BA17 / BA3b / BA4</sup>
 
 ### Takemura *et al.*
-[A Connectome of the Male Drosophila Ventral Nerve Cord](https://doi.org/10.7554/eLife.97769) <sup><i>eLife</i> (MANC)</sup>
+[A Connectome of the Male Drosophila Ventral Nerve Cord](https://doi.org/10.7554/eLife.97769) <sup><i>eLife</i> reviewed preprint (MANC)</sup>
 
 ### Marin *et al.*
-[Systematic Annotation of a Complete Adult Male Drosophila Nerve Cord Connectome Reveals Principles of Functional Organisation](https://doi.org/10.7554/eLife.97766) <sup><i>eLife</i> (MANC)</sup>
+[Systematic Annotation of a Complete Adult Male Drosophila Nerve Cord Connectome Reveals Principles of Functional Organisation](https://doi.org/10.7554/eLife.97766) <sup><i>eLife</i> reviewed preprint (MANC)</sup>
 
 ### Cheong *et al.*
-[Organization of Circuits Linking Descending Input to Motor Output in the Drosophila Male Adult Nerve Cord Connectome](https://doi.org/10.7554/eLife.96084) <sup><i>eLife</i> (MANC)</sup>
+[Organization of Circuits Linking Descending Input to Motor Output in the Drosophila Male Adult Nerve Cord Connectome](https://doi.org/10.7554/eLife.96084) <sup><i>eLife</i> (MANC); version of record 2026</sup>
 
 ### Azevedo *et al.*
 [Connectomic Reconstruction of a Female Drosophila Ventral Nerve Cord](https://doi.org/10.1038/s41586-024-07389-x) <sup><i>Nature</i> (FANC)</sup>
@@ -149,11 +307,35 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Zhang *et al.*
 [SegNeuron: 3D Neuron Instance Segmentation in Any EM Volume with a Generalist Model](https://doi.org/10.1007/978-3-031-72111-3_55) <sup>MICCAI 2024; EMNeuron</sup>
 
-### Wan *et al.*
-[TriSAM: Tri-Plane SAM for Zero-shot Cortical Blood Vessel Segmentation in VEM Images](https://arxiv.org/abs/2401.13961) <sup>BvEM</sup>
-
 ### Lu *et al.*
 [Diffusion-based Deep Learning Method for Augmenting Ultrastructural Imaging and Volume Electron Microscopy](https://doi.org/10.1038/s41467-024-49125-z) <sup><i>Nature Communications</i>; EMDiffuse</sup>
+
+### CellMap Project Team.
+[CellMap Segmentation Challenge](https://doi.org/10.25378/janelia.28034561) <sup>white paper on Janelia figshare; ground truth of the challenge</sup>
+
+### Peale *et al.*
+[iTome Volumetric Serial Sectioning Apparatus for TEM](https://doi.org/10.1101/2024.07.02.601671) <sup>preprint; Whole L1 Larva (Igor)</sup>
+
+### Fulton *et al.*
+[GAUSS-EM, Guided Accumulation of Ultrathin Serial Sections with a Static Magnetic Field for Volume Electron Microscopy](https://doi.org/10.1016/j.crmeth.2024.100720) <sup><i>Cell Reports Methods</i>; zebrafish eye and mouse olfactory bulb</sup>
+
+### Günther *et al.*
+[Species–specific Circuitry of Double Cone Photoreceptors in Two Avian Retinas](https://doi.org/10.1038/s42003-024-06697-2) <sup><i>Communications Biology</i>; European Robin Retina</sup>
+
+### Sammons *et al.*
+[Structure and Function of the Hippocampal CA3 Module](https://doi.org/10.1073/pnas.2312281120) <sup><i>PNAS</i>; CA3 Module (Sammons)</sup>
+
+### Han *et al.*
+[Multiplexed Volumetric CLEM Enabled by scFvs Provides Insights into the Cytology of Cerebellar Cortex](https://doi.org/10.1038/s41467-024-50411-z) <sup><i>Nature Communications</i>; scFv vCLEM Cerebellum</sup>
+
+### Lu *et al.*
+[Electron Microscopic Mapping of Mitochondrial Morphology in the Cochlear Nerve Fibers](https://doi.org/10.1007/s10162-024-00957-y) <sup><i>Journal of the Association for Research in Otolaryngology</i>; Cochlear Nerve Fibers</sup>
+
+### Ackerman *et al.*
+[Data Release: High-Resolution Imaging and Segmentation of P7 Mouse Tissue Microarchitecture Using FIB-SEM and Machine Learning](https://doi.org/10.1101/2024.09.05.611438) <sup>preprint; P7 Mouse Tissues</sup>
+
+### Parlakgül *et al.*
+[Spatial Mapping of Hepatic ER and Mitochondria Architecture Reveals Zonated Remodeling in Fasting and Obesity](https://doi.org/10.1038/s41467-024-48272-7) <sup><i>Nature Communications</i>; mouse liver</sup>
 
 
 ## 2023
@@ -174,7 +356,7 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 [Syncytial Nerve Net in a Ctenophore Adds Insights on the Evolution of Nervous Systems](https://doi.org/10.1126/science.ade5645) <sup><i>Science</i></sup>
 
 ### Chua *et al.*
-[A Complete Reconstruction of the Early Visual System of an Adult Insect](https://www.cell.com/current-biology/fulltext/S0960-9822(23)01237-X) <sup><i>Current Biology</i>; Megaphragma</sup>
+[A Complete Reconstruction of the Early Visual System of an Adult Insect](https://doi.org/10.1016/j.cub.2023.09.021) <sup><i>Current Biology</i>; Megaphragma</sup>
 
 ### Wildenberg *et al.*
 [Isochronic Development of Cortical Synapses in Primates and Mice](https://doi.org/10.1038/s41467-023-43088-3) <sup><i>Nature Communications</i></sup>
@@ -188,6 +370,33 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Song *et al.*
 [High-contrast En Bloc Staining of Mouse Whole-brain and Human Brain Samples for EM-based Connectomics](https://doi.org/10.1038/s41592-023-01866-3) <sup><i>Nature Methods</i></sup>
 
+### McQuate *et al.*
+[Activity Regulates a Cell Type-specific Mitochondrial Phenotype in Zebrafish Lateral Line Hair Cells](https://doi.org/10.7554/eLife.80468) <sup><i>eLife</i>; Lateral-line Mitochondria</sup>
+
+### Spirou *et al.*
+[High-resolution Volumetric Imaging Constrains Compartmental Models to Explore Synaptic Integration and Temporal Processing by Cochlear Nucleus Globular Bushy Cells](https://doi.org/10.7554/eLife.83393) <sup><i>eLife</i>; Cochlear Nucleus</sup>
+
+### Handler *et al.*
+[Three-dimensional Reconstructions of Mechanosensory End Organs Suggest a Unifying Mechanism underlying Dynamic, Light Touch](https://doi.org/10.1016/j.neuron.2023.08.023) <sup><i>Neuron</i>; Touch End Organs</sup>
+
+### Cordero Cervantes *et al.*
+[3D Reconstruction of the Cerebellar Germinal Layer Reveals Tunneling Connections Between Developing Granule Cells](https://doi.org/10.1126/sciadv.adf3471) <sup><i>Science Advances</i>; Developing Cerebellum (P0&ndash;P7)</sup>
+
+### Maher *et al.*
+[3D Electron Microscopy and Volume-based Bouton Sorting Reveal the Selectivity of Inputs onto Geniculate Relay Cell and Interneuron Dendrite Segments](https://doi.org/10.3389/fnana.2023.1150747) <sup><i>Frontiers in Neuroanatomy</i>; dLGN (Maher)</sup>
+
+### Cano-Astorga *et al.*
+[3D Synaptic Organization of Layer III of the Human Anterior Cingulate and Temporopolar Cortex](https://doi.org/10.1093/cercor/bhad232) <sup><i>Cerebral Cortex</i>; cingulate and temporopolar cortex</sup>
+
+### Han *et al.*
+[Mapping Alzheimer’s Molecular Pathologies in Large-Scale Connectomics Data: A Publicly Accessible Correlative Microscopy Resource](https://doi.org/10.1101/2023.10.24.563674) <sup>preprint; 3xTg Alzheimer vCLEM</sup>
+
+### Liu *et al.*
+[A Soma Segmentation Benchmark in Full Adult Fly Brain](https://doi.org/10.1109/CVPR52729.2023.00715) <sup>CVPR 2023; EMADS</sup>
+
+### Gallusser *et al.*
+[Deep Neural Network Automated Segmentation of Cellular Structures in Volume Electron Microscopy](https://doi.org/10.1083/jcb.202208005) <sup><i>Journal of Cell Biology</i>; ASEM</sup>
+
 
 ## 2022
 
@@ -200,6 +409,18 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Turner *et al.*
 [Reconstruction of Neocortex: Organelles, Compartments, Cells, Circuits, and Activity](https://doi.org/10.1016/j.cell.2022.01.023)
 <p align="center"><img src="FIGURE/MICrONS_Layer_23.jpg" width="512"></p>
+
+### Mulcahy *et al.*
+[Post-embryonic Remodeling of the C. elegans Motor Circuit](https://doi.org/10.1016/j.cub.2022.09.065) <sup><i>Current Biology</i>; L1&ndash;L2 Motor Circuit</sup>
+
+### Santella *et al.*
+[Cross-modality Synthesis of EM Time Series and Live Fluorescence Imaging](https://doi.org/10.7554/eLife.77918) <sup><i>eLife</i>; Embryo Series</sup>
+
+### Shinomiya *et al.*
+[Neuronal Circuits Integrating Visual Motion Information in Drosophila melanogaster](https://doi.org/10.1016/j.cub.2022.06.061) <sup><i>Current Biology</i>; FIB-19</sup>
+
+### Parlakgül *et al.*
+[Regulation of Liver Subcellular Architecture Controls Metabolic Homeostasis](https://doi.org/10.1038/s41586-022-04488-5) <sup><i>Nature</i>; mouse liver</sup>
 
 
 ## 2021
@@ -236,7 +457,7 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 [A Multi-scale Brain Map Derived from Whole-brain Volumetric Reconstructions](https://doi.org/10.1038/s41586-021-03284-x) <sup><i>Nature</i>; C. elegans nerve ring</sup>
 
 ### Vergara *et al.*
-[Whole-body Integration of Gene Expression and Single-cell Morphology](https://www.cell.com/cell/fulltext/S0092-8674(21)00876-X) <sup><i>Cell</i>; Platynereis</sup>
+[Whole-body Integration of Gene Expression and Single-cell Morphology](https://doi.org/10.1016/j.cell.2021.07.017) <sup><i>Cell</i>; Platynereis</sup>
 
 ### Sayre *et al.*
 [A Projectome of the Bumblebee Central Complex](https://doi.org/10.7554/eLife.68911) <sup><i>eLife</i></sup>
@@ -249,6 +470,30 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 
 ### Xu *et al.*
 [An Open-access Volume Electron Microscopy Atlas of Whole Cells and Tissues](https://doi.org/10.1038/s41586-021-03992-4) <sup><i>Nature</i>; OpenOrganelle</sup>
+
+### Valdes-Aleman *et al.*
+[Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila](https://doi.org/10.1016/j.neuron.2020.10.004) <sup><i>Neuron</i>; Larval VNC Partner Specificity</sup>
+
+### Guan *et al.*
+[A Specialized Spinal Circuit for Command Amplification and Directionality During Escape Behavior](https://doi.org/10.1073/pnas.2106785118) <sup><i>PNAS</i>; Adult Spinal Escape Circuit</sup>
+
+### Cano-Astorga *et al.*
+[Three-Dimensional Synaptic Organization of Layer III of the Human Temporal Neocortex](https://doi.org/10.1093/cercor/bhab120) <sup><i>Cerebral Cortex</i>; temporal cortex BA21</sup>
+
+### Domínguez-Álvaro *et al.*
+[3D Ultrastructural Study of Synapses in the Human Entorhinal Cortex](https://doi.org/10.1093/cercor/bhaa233) <sup><i>Cerebral Cortex</i>; entorhinal cortex</sup>
+
+### Abdollahzadeh *et al.*
+[DeepACSON Automated Segmentation of White Matter in 3D Electron Microscopy](https://doi.org/10.1038/s42003-021-01699-w) <sup><i>Communications Biology</i>; White Matter TBI (DeepACSON)</sup>
+
+### Müller *et al.*
+[3D FIB-SEM Reconstruction of Microtubule–organelle Interaction in Whole Primary Mouse β Cells](https://doi.org/10.1083/jcb.202010039) <sup><i>Journal of Cell Biology</i>; BetaSeg</sup>
+
+### Uwizeye *et al.*
+[Morphological Bases of Phytoplankton Energy Management and Physiological Responses Unveiled by 3D Subcellular Imaging](https://doi.org/10.1038/s41467-021-21314-0) <sup><i>Nature Communications</i>; Phytoplankton Cells</sup>
+
+### Guay *et al.*
+[Dense Cellular Segmentation for EM Using 2D–3D Neural Network Ensembles](https://doi.org/10.1038/s41598-021-81590-0) <sup><i>Scientific Reports</i>; platelet labels</sup>
 
 
 ## 2020
@@ -267,6 +512,15 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Montero-Crespo *et al.*
 [Three-dimensional Synaptic Organization of the Human Hippocampal CA1 Field](https://doi.org/10.7554/eLife.57013) <sup>human CA1</sup>
 
+### Zhang *et al.*
+[Circuit Reorganization Shapes the Developing Human Foveal Midget Connectome Toward Single-Cone Resolution](https://doi.org/10.1016/j.neuron.2020.09.014) <sup><i>Neuron</i>; Developing Human Fovea</sup>
+
+### Karabağ *et al.*
+[Semantic Segmentation of HeLa Cells: An Objective Comparison Between One Traditional Algorithm and Four Deep-learning Architectures](https://doi.org/10.1371/journal.pone.0230605) <sup><i>PLOS ONE</i>; HeLa pellet labels</sup>
+
+### Žerovnik Mekuč *et al.*
+[Automatic Segmentation of Mitochondria and Endolysosomes in Volumetric Electron Microscopy Data](https://doi.org/10.1016/j.compbiomed.2020.103693) <sup><i>Computers in Biology and Medicine</i>; UroCell</sup>
+
 
 ## 2019
 
@@ -278,6 +532,9 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 
 ### Hong *et al.*
 [Evolution of Neuronal Anatomy and Circuitry in Two Highly Divergent Nematode Species](https://doi.org/10.7554/eLife.47155) <sup><i>eLife</i>; Pristionchus amphid</sup>
+
+### Templier.
+[MagC, Magnetic Collection of Ultrathin Sections for Volumetric Correlative Light and Electron Microscopy](https://doi.org/10.7554/eLife.45696) <sup><i>eLife</i>; MagC Zebra Finch</sup>
 
 
 ## 2018
@@ -295,6 +552,18 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Bae *et al.*
 [Digital Museum of Retinal Ganglion Cells with Dense Anatomy and Physiology](https://doi.org/10.1016/j.cell.2018.04.040) <sup>EyeWire museum</sup>
 
+### Boergens *et al.*
+[Full Reconstruction of Large Lobula Plate Tangential Cells in Drosophila from a 3D EM Dataset](https://doi.org/10.1371/journal.pone.0207828) <sup><i>PLOS ONE</i>; Lobula Plate Tangential Cells</sup>
+
+### Dow *et al.*
+[Connectomics of the Zebrafish's Lateral-line Neuromast Reveals Wiring and Miswiring in a Simple Microcircuit](https://doi.org/10.7554/eLife.33988) <sup><i>eLife</i>; Neuromasts (Dow2018)</sup>
+
+### Domínguez-Álvaro *et al.*
+[Three-dimensional Analysis of Synapses in the Transentorhinal Cortex of Alzheimer’s Disease Patients](https://doi.org/10.1186/s40478-018-0520-6) <sup><i>Acta Neuropathologica Communications</i>; transentorhinal cortex</sup>
+
+### Li *et al.*
+[A Fast Forward 3D Connection Algorithm for Mitochondria and Synapse Segmentations from Serial EM Images](https://doi.org/10.1186/s13040-018-0183-7) <sup><i>BioData Mining</i>; Synapse178</sup>
+
 
 ## 2017
 
@@ -308,13 +577,16 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 [The Complete Connectome of a Learning and Memory Centre in an Insect Brain](https://doi.org/10.1038/nature23455) <sup>larval Drosophila mushroom body</sup>
 
 ### Schmidt *et al.*
-[Axonal Synapse Sorting in Medial Entorhinal Cortex](https://doi.org/10.1038/nature24005) <sup>mouse MEC</sup>
+[Axonal Synapse Sorting in Medial Entorhinal Cortex](https://doi.org/10.1038/nature24005) <sup>rat MEC</sup>
 
 ### Vishwanathan *et al.*
 [Electron Microscopic Reconstruction of Functionally Identified Cells in a Neural Integrator](https://doi.org/10.1016/j.cub.2017.06.028) <sup>zebrafish hindbrain</sup>
 
 ### Gerhard *et al.*
 [Conserved Neural Circuit Structure across Drosophila Larval Development Revealed by Comparative Connectomics](https://doi.org/10.7554/eLife.29089) <sup><i>eLife</i></sup>
+
+### Takemura *et al.*
+[A Connectome of a Learning and Memory Center in the Adult Drosophila Brain](https://doi.org/10.7554/eLife.26975) <sup><i>eLife</i>; Mushroom Body Alpha Lobe</sup>
 
 
 ## 2016
@@ -352,6 +624,12 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 ### Berning *et al.*
 [SegEM: Efficient Image Analysis for High-Resolution Connectomics](https://doi.org/10.1016/j.neuron.2015.09.003)
 
+### Arganda-Carreras *et al.*
+[Crowdsourcing the Creation of Image Segmentation Algorithms for Connectomics](https://doi.org/10.3389/fnana.2015.00142) <sup><i>Frontiers in Neuroanatomy</i>; ISBI 2012 challenge</sup>
+
+### Bhatla *et al.*
+[Distinct Neural Circuits Control Rhythm Inhibition and Spitting by the Myogenic Pharynx of C. elegans](https://doi.org/10.1016/j.cub.2015.06.052) <sup><i>Current Biology</i>; C. elegans Pharynx</sup>
+
 
 ## 2014
 
@@ -369,6 +647,9 @@ Companion papers in the same <i>Nature</i> package ([collection](https://www.nat
 
 ### Takemura *et al.*
 [A Visual Motion Detection Circuit Suggested by Drosophila Connectomics](https://doi.org/10.1038/nature12450)
+
+### Bumbarger *et al.*
+[System-wide Rewiring Underlies Behavioral Differences in Predatory and Bacterial-Feeding Nematodes](https://doi.org/10.1016/j.cell.2012.12.013) <sup><i>Cell</i>; Pristionchus Pharynx</sup>
 
 
 ## 2011

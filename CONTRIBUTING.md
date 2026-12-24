@@ -16,7 +16,7 @@ A dataset whose data cannot be accessed (not even through a viewer) can be liste
 | You want to add | File | Section |
 |:--|:--|:--|
 | A raw or reconstructed vEM volume | [DATASET.md](DATASET.md) | the table for its organism (or *Benchmark Cubes*, *Cell Biology*) |
-| Labeled data for training/evaluating models | [README.md](README.md#accessible-ground-truth) | *Accessible Ground Truth* |
+| Labeled data for training/evaluating models | [README.md](README.md#accessible-ground-truth) | *Accessible Ground Truth*, in the group for its task |
 | A challenge or benchmark with a leaderboard | [README.md](README.md#benchmarks-and-challenges) | *Benchmarks and Challenges* |
 | The paper behind a dataset | [REFERENCE.md](REFERENCE.md) | the heading for its publication year |
 | A data portal, viewer or analysis tool | [README.md](README.md#data-portals-and-tools) | *Data Portals and Tools* / *Related Code* |
@@ -28,7 +28,8 @@ A dataset whose data cannot be accessed (not even through a viewer) can be liste
 * **Units**: volume size in µm (x × y × z, e.g. `250x250x250`; use mm<sup>3</sup> for whole brains), voxel size in nm (x × y × z, e.g. `4x4x40`).
 * **Numbers**: comma thousands separators (`139,255 neurons`); say what the number counts (neurons, cells, synapses, skeletons, instances).
 * **Microscopy**: use the abbreviations defined in [BACKGROUND.md](BACKGROUND.md#imaging-techniques) (e.g. `SBEM`, `FIB-SEM`, `mSEM`, `ssTEM (GridTape)`).
-* **Order**: newest first within a table; references newest first within a year.
+* **Ground truth**: in *Accessible Ground Truth*, say how much is labeled and public (number and size of the labeled blocks in voxels and µm, or the number of neurons, synapses, instances or image pairs), and name in the note what is withheld for a challenge or only predicted automatically.
+* **Order**: newest first within a table or a group of a table; in REFERENCE.md the years run newest first, and new entries go to the top of their year.
 * **Links**: link the data itself (portal, bucket, DOI of the data deposit) in *Link*, and the paper via [REFERENCE.md](REFERENCE.md) in *Reference*, using relative links such as `REFERENCE.md#2025` so they also work in forks.
 * **Preprints**: mark them as `(preprint)` and update the entry once the paper is published.
 * Leave a cell empty rather than guessing; cite the source of any number you add.

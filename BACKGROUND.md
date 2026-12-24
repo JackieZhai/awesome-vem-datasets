@@ -37,7 +37,7 @@ What sets vEM datasets apart is their size. One cubic millimetre at 4&times;4&ti
 | 2013 | dense reconstructions of the mouse retina (e2006) and the fly medulla | SBEM / ssTEM |
 | 2015 | saturated reconstruction of mouse neocortex (Kasthuri15); multibeam SEM ([Eberle *et al.*](https://doi.org/10.1111/jmi.12224)) | ATUM-SEM / mSEM |
 | 2016 | CNS connectome of a chordate larva (*Ciona*) | ssTEM |
-| 2017 | whole larval zebrafish brain imaged | ssTEM |
+| 2017 | whole larval zebrafish brain imaged | ATUM-SEM |
 | 2018 | whole adult *Drosophila* brain imaged (FAFB); flood-filling networks | TEMCA2 |
 | 2019 | connectomes of both *C. elegans* sexes; dense L4 connectome of mouse barrel cortex | ssTEM / SBEM |
 | 2020 | hemibrain: ~25,000 neurons of the fly central brain | FIB-SEM |
@@ -45,8 +45,8 @@ What sets vEM datasets apart is their size. One cubic millimetre at 4&times;4&ti
 | 2022 | mouse&ndash;macaque&ndash;human cortex comparison; automated whole-brain larval zebrafish reconstruction | SBEM |
 | 2023 | complete larval *Drosophila* brain connectome; *Nature* lists vEM among its [technologies to watch](https://doi.org/10.1038/d41586-023-00178-y) | ssTEM |
 | 2024 | FlyWire: first complete adult brain connectome (139,255 neurons); complete male and female fly nerve cords (MANC, FANC); H01 published | ssTEM / FIB-SEM |
-| 2025 | MICrONS published; complete fly optic lobe; whole-body *Platynereis* connectome; Fish1 and Fish-X preprints; *Nature Methods* [Method of the Year](https://doi.org/10.1038/s41592-025-02988-6): EM-based connectomics | autoTEM / FIB-SEM / ssTEM |
-| 2026 | complete adult fly CNS connectomes published (male CNS, BANC); mouse hippocampal CA3 connectome | FIB-SEM / ssTEM |
+| 2025 | MICrONS published; complete fly optic lobe; whole-body *Platynereis* connectome; Fish1 and Fish-X preprints; *Nature Methods* [Method of the Year](https://doi.org/10.1038/s41592-025-02988-6): EM-based connectomics | autoTEM / FIB-SEM / ssTEM / ATUM-(m)SEM |
+| 2026 | complete adult fly CNS connectomes published (male CNS, BANC); mouse hippocampal CA3 and human foveal retina connectomes; petascale volume of mouse entorhinal cortex (preprint) | FIB-SEM / ssTEM / SBEM / ATUM-mSEM |
 
 
 ## Imaging Techniques
@@ -57,13 +57,15 @@ What sets vEM datasets apart is their size. One cubic millimetre at 4&times;4&ti
 | **FIB-SEM** | focused (Ga<sup>+</sup>) ion beam mills a few nm per step ([Knott *et al.* 2008](https://doi.org/10.1523/JNEUROSCI.3189-07.2008)); *enhanced* FIB-SEM runs for months, and *hot-knife* partitioning into 20 μm slabs lets many machines image one sample in parallel ([Xu *et al.* 2017](https://doi.org/10.7554/eLife.25916); [Hayworth *et al.* 2015](https://doi.org/10.1038/nmeth.3292)) | 4&ndash;10 isotropic | best isotropic resolution; slow, small field per machine | FIB-25, hemibrain, MANC, male CNS, OpenOrganelle |
 | **GCIB-SEM** | broad gas-cluster ion beam polishes mm-wide surfaces of thick sections ([Hayworth *et al.* 2020](https://doi.org/10.1038/s41592-019-0641-2)) | ~10 isotropic | isotropic voxels over large areas; still young | &ndash; |
 | **ATUM-SEM** | sections collected on tape by an automated tape-collecting ultramicrotome, imaged by SEM | 3&ndash;8 in-plane, 30&ndash;40 axial | sections are kept and can be re-imaged; alignment and section defects | Kasthuri 2015, dLGN (Morgan 2016) |
-| **mSEM** (multibeam SEM) | 61 or 91 electron beams image a hexagonal field in parallel, usually of ATUM sections ([Eberle *et al.* 2015](https://doi.org/10.1111/jmi.12224)) | 4&ndash;8 in-plane, 30&ndash;35 axial | highest SEM throughput; needs section collection and heavy alignment | H01, cortical column (Sievers 2024) |
+| **mSEM** (multibeam SEM) | 61 or 91 electron beams image a hexagonal field in parallel, usually of ATUM sections ([Eberle *et al.* 2015](https://doi.org/10.1111/jmi.12224)) | 4&ndash;8 in-plane, 30&ndash;35 axial | highest SEM throughput; needs section collection and heavy alignment | H01, Fish1, cortical column (Sievers 2024) |
 | **ssTEM** / **TEMCA** | serial sections on grids imaged by TEM with camera arrays ([Bock *et al.* 2011](https://doi.org/10.1038/nature09802); TEMCA2 in [Zheng *et al.* 2018](https://doi.org/10.1016/j.cell.2018.06.019)) | 3.5&ndash;4 in-plane, 35&ndash;50 axial | fast and high contrast; fragile sections on film | C. elegans, L1EM, FAFB, Bock 2011 |
 | **autoTEM** / **GridTape** | sections on tape with slotted windows imaged by reel-to-reel TEMs ([Yin *et al.* 2020](https://doi.org/10.1038/s41467-020-18659-3); [Phelps *et al.* 2021](https://doi.org/10.1016/j.cell.2020.12.013)); [beam-deflection TEM](https://doi.org/10.1038/s41467-024-50846-4) speeds up mm-scale imaging | 3&ndash;4.3 in-plane, 40&ndash;45 axial | petascale TEM throughput, sections preserved | MICrONS, FANC, BANC, PPC (Kuan 2024), CA3 (Zheng 2026) |
-| **ssET** | serial sections imaged as tilt series and reconstructed tomographically | ~1&ndash;5 isotropic | resolves vesicles and synaptic ultrastructure; small volumes | synapse ultrastructure studies |
+| **ssET** | serial sections imaged as tilt series and reconstructed tomographically; recently scaled toward connectomics ([Kuan *et al.* 2026](https://doi.org/10.1038/s41592-026-03345-x)) | ~1&ndash;5 isotropic | resolves vesicles and synaptic ultrastructure; small volumes | synapse ultrastructure studies |
 | **Array tomography** | serial sections on slides/wafers imaged by fluorescence LM and/or SEM ([Micheva and Smith 2007](https://doi.org/10.1016/j.neuron.2007.06.014)) | LM: ~100&ndash;200; SEM: few nm | molecular labels on the same sections | CLEM studies |
 
 **Abbreviations used in the tables.** SBEM = serial block-face SEM (also SBF-SEM); FIB-SEM = focused ion beam SEM (*enhanced* FIB-SEM for long-running, large-volume systems); GCIB-SEM = gas cluster ion beam SEM; ATUM-SEM = automated tape-collecting ultramicrotome + SEM; mSEM = multibeam SEM (ATUM-mSEM when imaging ATUM tape); ssSEM = serial sections on wafers or tape imaged by SEM; ssTEM = serial-section TEM (TEMCA/TEMCA2 camera arrays, GridTape); autoTEM = automated reel-to-reel TEM; ssET = serial-section electron tomography; ssEM = serial-section EM where the modality is unspecified; CLEM = correlative light and electron microscopy; HPF = high-pressure freezing.
+
+**Recent variants.** Sections can also be collected directly on silicon wafers, without tape: with magnets ([MagC](https://doi.org/10.7554/eLife.45696), [GAUSS-EM](https://doi.org/10.1016/j.crmeth.2024.100720)) or with static ionizers ([DRIFT-EM](https://doi.org/10.1016/j.crmeth.2026.101429)). Because serial sections are kept, the microscope can spend its time where it matters: [SmartEM](https://doi.org/10.1038/s41592-025-02929-3) scans fast and rescans difficult regions slowly, and [RAEM](https://doi.org/10.64898/2026.06.18.732873) (preprint) surveys sections at low resolution and returns to chosen targets at 2&ndash;4 nm.
 
 **Correlative and complementary methods.** Many recent datasets register EM to light microscopy of the *same* specimen: in vivo calcium imaging before EM (functional connectomics; e.g., Bock 2011, Lee 2016, MICrONS), confocal / expansion imaging of molecular labels (e.g., Fish1), or X-ray micro-CT for targeting. Two non-EM routes to dense reconstruction are emerging and are listed here only as context: X-ray holographic nano-tomography ([Kuan *et al.* 2020](https://doi.org/10.1038/s41593-020-0704-9)) and expansion-microscopy-based connectomics such as LICONN ([Tavakoli *et al.* 2025](https://doi.org/10.1038/s41586-025-08985-1)).
 
@@ -109,11 +111,11 @@ The *Machine Intelligence from Cortical Networks* program (Allen Institute, Bayl
 
 ### Fly Connectomics (Janelia FlyEM, FlyWire and Partners)
 
-Janelia's FlyEM team released the hemibrain (2020), the male ventral nerve cord MANC (2024), the optic lobe (2025) and the complete male CNS (2026) on [neuPrint](https://neuprint.janelia.org/); the Princeton-led FlyWire community completed the FAFB whole-brain connectome (2024); and GridTape TEM produced FANC (2024) and the brain-and-nerve-cord BANC (2026). See [The Adult Drosophila Connectome Ecosystem](https://flyconnecto.me/2026/09/04/the-adult-drosophila-connectome-ecosystem/) for how the six adult datasets relate.
+Janelia's FlyEM team published the hemibrain (2020), the male ventral nerve cord MANC (2024), the optic lobe (2025) and the complete male CNS (2026), all available on [neuPrint](https://neuprint.janelia.org/); the Princeton-led FlyWire community completed the FAFB whole-brain connectome (2024); and GridTape TEM produced FANC (2024) and the brain-and-nerve-cord BANC (2026). See [The Adult Drosophila Connectome Ecosystem](https://flyconnecto.me/2026/09/04/the-adult-drosophila-connectome-ecosystem/) for how the six adult datasets relate. Announced next steps are a whole-brain connectome of the female mosquito *Aedes aegypti*, funded by Wellcome ([announcement](https://flyconnecto.me/2025/05/07/new-project-an-aedes-aegypti-brain-connectome/)), and whole-brain connectomes of seven fruit fly species in the ERC Synergy project [CircuitEvolution](https://cordis.europa.eu/project/id/101167460) (&euro;11.9 million, 2025&ndash;2031). At Janelia, larval zebrafish ([Fish Fire&Wire](https://www.janelia.org/fish-firewire)) and adult *Danionella* connectomes are [in progress](https://www.eurekalert.org/news-releases/1141929).
 
 ### Wellcome Report
 
-[Scaling up Connectomics](https://wellcome.org/reports/scaling-connectomics) (2023) sets a whole-mouse-brain EM connectome within 10&ndash;15 years as the goal and recommends investment in the wider connectomics ecosystem ([supporting data](https://doi.org/10.5281/zenodo.7599974)).
+[Scaling up Connectomics](https://wellcome.org/insights/reports/scaling-connectomics) (2023) sets a whole-mouse-brain EM connectome within 10&ndash;15 years as the goal and recommends investment in the wider connectomics ecosystem ([supporting data](https://doi.org/10.5281/zenodo.7599974)).
 
 ### STI 2030-Major Projects
 
@@ -122,9 +124,13 @@ Science and Technology Innovation 2030 Major Program (Brain Science and Brain-in
 This project will focus on non-human primate full-brain meso-connectome; a commentary can be found at https://doi.org/10.1016/j.cell.2022.05.011.
 <p align="center"><img src="FIGURE/STI2030.png" width="768"></p>
 
+### National Connectomics and Ultrastructure Volume Observatory (NCUVO)
+
+The US National Science Foundation awarded ~$19 million (2026&ndash;2031) to the University of Vermont (led by Davi Bock) and UC San Diego to design and validate a shared high-throughput volume EM observatory ([UVM](https://www.uvm.edu/uvmnews/news/uvm-launches-19-million-national-observatory-unlock-secrets-neurobiology); [UCSD](https://today.ucsd.edu/story/uc-san-diego-and-university-of-vermont-share-19m-from-nsf-to-build-national-biological-observatory)).
+
 ### Volume EM Community
 
-The grassroots vEM community ([volumeem.org](https://www.volumeem.org/about-us.html)) runs working groups, keeps a curated reading list ([IntrovEM papers](https://www.volumeem.org/introvem-papers.html)) and started a Gordon Research Conference on volume EM in 2023; see also [Collinson *et al.* 2023](https://doi.org/10.1038/s41592-023-01861-8) and the community case for data sharing by [Czymmek *et al.* 2024](https://doi.org/10.1038/s41556-024-01381-3).
+The grassroots vEM community ([volumeem.org](https://www.volumeem.org/about-us.html)) runs working groups, keeps a curated reading list ([IntrovEM papers](https://www.volumeem.org/introvem-papers.html)) and started a Gordon Research Conference on volume EM in 2023; see also [Collinson *et al.* 2023](https://doi.org/10.1038/s41592-023-01861-8) and the community case for data sharing by [Czymmek *et al.* 2024](https://doi.org/10.1038/s41556-024-01381-3). In the UK, [CCP-volumeEM](https://www.ccp-volumeem.ac.uk/) has been building a collaborative computational project around shared vEM software, a good-practice guide and training since 2025.
 
 
 ## Species
