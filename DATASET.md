@@ -2,7 +2,7 @@
 
 *Raw and reconstructed volume EM datasets, grouped by organism and listed newest first.* &nbsp;[&larr; back to the list](README.md) · [primer](BACKGROUND.md) · [references](REFERENCE.md)
 
-**How to read the tables.** *Size* is the imaged volume in μm (x&times;y&times;z) unless stated otherwise; for released volumes it is often the bounding box of the aligned stack, which can include empty margins; *Resolution* is the voxel size in nm (x&times;y&times;z); *Number* says what was reconstructed or annotated; *Reference* points to the publication year in [REFERENCE.md](REFERENCE.md). Empty cells are unknown rather than zero. Microscopy abbreviations (SBEM, FIB-SEM, ATUM-SEM, mSEM, ssSEM, ssTEM, autoTEM, ssEM, CLEM) are explained in the [primer](BACKGROUND.md#imaging-techniques).
+**How to read the tables.** *Size* is the imaged volume in μm (x&times;y&times;z) unless stated otherwise; for released volumes it is often the bounding box of the aligned stack, which can include empty margins; *Resolution* is the voxel size in nm (x&times;y&times;z), which for some *Benchmark Cubes* is that of the released, downsampled images; *Number* says what was reconstructed or annotated; *Reference* points to the publication year in [REFERENCE.md](REFERENCE.md). Empty cells are unknown rather than zero. Microscopy abbreviations (SBEM, FIB-SEM, ATUM-SEM, mSEM, ssSEM, ssTEM, autoTEM, ssEM, CLEM) are explained in the [primer](BACKGROUND.md#imaging-techniques).
 
 ## Contents
 

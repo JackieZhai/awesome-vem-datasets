@@ -239,13 +239,13 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
 
 ## Accessible Ground Truth
 
-*Labeled data for training and evaluating segmentation, detection and proofreading models, grouped by task and listed newest first.* The *Ground truth* column says how much is labeled and publicly available, in the unit that fits the task (voxels, instances, neurons, image pairs); labels that are withheld for a challenge or that are only automated predictions are named in the note. &ldquo;Fly&rdquo; is <i>Drosophila melanogaster</i>; 520<sup>3</sup> stands for 520x520x520 voxels.
+*Labeled data for training and evaluating segmentation, detection and proofreading models, grouped by task and listed newest first.* The *Ground truth* column says how much is labeled and publicly available, in the unit that fits the task (voxels, instances, neurons, image pairs). *Resolution* is the voxel size at which the sample was imaged; a second line (<i>labels:</i>) gives the voxel size of the labels only where it differs, for example because they were drawn on downsampled images. Labels that are withheld for a challenge or that are only automated predictions are named in the note. &ldquo;Fly&rdquo; is <i>Drosophila melanogaster</i>; 520<sup>3</sup> stands for 520x520x520 voxels.
 
 <table>
     <tr>
         <th>Name<br><i>year</i></th>
         <th>Sample<br><i>microscopy</i></th>
-        <th>Label voxel<br><i>nm<sup>3</sup></i></th>
+        <th>Resolution<br><i>nm<sup>3</sup></i></th>
         <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ground&nbsp;truth&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
         <th>Link</th>
         <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
@@ -264,7 +264,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Wafer (MEC)<br><i>2025</i></td>
         <td>mouse medial entorhinal cortex<br><i>mSEM</i></td>
-        <td>8x8x35</td>
+        <td>4x4x35<br><i>labels: 8x8x35</i></td>
         <td>6 blocks of 1250x1250x125 voxels<br>(10x10x4.4 μm each, 1.17 billion voxels)</td>
         <td><a href="https://huggingface.co/datasets/cyd0806/wafer_EM">huggingface</a></td>
         <td>TokenUnify (ICCV 2025); 4 training, 1 validation and 1 test block; needs a Hugging Face login and a form that is approved automatically</td>
@@ -272,7 +272,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>DenSpineEM<br><i>2025</i></td>
         <td>mouse somatosensory cortex (Kasthuri15); mouse visual and human temporal cortex (AxonEM volumes)<br><i>ATUM-SEM, ssTEM, ATUM-mSEM</i></td>
-        <td>&ndash;</td>
+        <td>3x3x30<br>3.58x3.58x40<br>4x4x33<br><i>labels: 6x6x30, 7x7x40, 8x8x33</i></td>
         <td>4,476 dendritic spines on 70 dendrites (3,827 on 50 / 335 on 10 / 314 on 10)</td>
         <td><a href="https://huggingface.co/datasets/pytc/DenSpineEM">huggingface</a></td>
         <td>dendrite and spine instance labels with point clouds, without the EM images (Gu <i>et al.</i> 2025)</td>
@@ -280,7 +280,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>LSD benchmark volumes<br><i>2023</i></td>
         <td>fly central brain (hemibrain); also J0126 and FIB-25<br><i>FIB-SEM, SBEM</i></td>
-        <td>8x8x8<br>9x9x20</td>
+        <td>8x8x8<br>9x9x20<br>10x10x10</td>
         <td>hemibrain: 6 blocks of 520<sup>3</sup> + 2 of 256<sup>3</sup> voxels (449 μm<sup>3</sup>) and 3 sparsely labeled test regions with proofread neurons (12&ndash;22 μm per side)</td>
         <td><a href="https://github.com/funkelab/lsd">github</a><br><a href="https://open-neurodata.s3.amazonaws.com/funke/structure.md">aws (file tree)</a></td>
         <td>training and evaluation data of Local Shape Descriptors (Sheridan <i>et al.</i> 2023) at s3://open-neurodata/funke/; the Zebrafinch and FIB-25 parts are the same labels as the J0126 and FIB-25 rows</td>
@@ -288,16 +288,16 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>AxonEM<br><i>2021</i></td>
         <td>mouse visual cortex (MICrONS Pinky); human temporal cortex (H01)<br><i>ssTEM, ATUM-mSEM</i></td>
-        <td>7x7x40<br>8x8x30</td>
-        <td>18 blocks of 512x512x50 voxels: 9 mouse (3.6x3.6x2 μm) + 9 human (4.1x4.1x1.5 μm)</td>
+        <td>3.58x3.58x40<br>4x4x33<br><i>labels: 7x7x40, 8x8x33</i></td>
+        <td>18 blocks of 512x512x50 voxels: 9 mouse (3.7x3.7x2 μm) + 9 human (4.1x4.1x1.7 μm)</td>
         <td><a href="https://axonem.grand-challenge.org/">grand-challenge</a><br><a href="https://huggingface.co/datasets/pytc/AxonEM">huggingface</a></td>
-        <td>test labels (~18,000 axons in two 30x30x30 μm volumes) are withheld and scored by the challenge server</td>
+        <td>test labels (~18,000 axons in two 30x30x30 μm volumes) are withheld and scored by the challenge server; the paper writes 8x8x30 for the human labels</td>
     </tr>
     <tr>
         <td>MICrONS Pinky (training)<br><i>2021</i></td>
         <td>mouse visual cortex, layer 2/3<br><i>ssTEM</i></td>
-        <td>4x4x40</td>
-        <td>12 stacks, 512x512x100 to 2048x2048x256 voxels<br>(up to 8.2x8.2x10.2 μm)</td>
+        <td>3.58x3.58x40</td>
+        <td>12 stacks, 512x512x100 to 2048x2048x256 voxels<br>(up to 7.3x7.3x10.2 μm)</td>
         <td><a href="https://zenodo.org/records/5760218">zenodo</a><br><a href="https://bossdb.org/project/microns_pinky2021">bossdb</a></td>
         <td>HDF5 with neuron, mitochondria and synapse (PSD) labels; some stacks are only partly labeled; the same record holds training stacks of the MICrONS mm<sup>3</sup> (minnie) and basil volumes</td>
     </tr>
@@ -328,7 +328,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Harris2015<br><i>2015</i></td>
         <td>rat hippocampal CA1 neuropil<br><i>ssTEM</i></td>
-        <td>~2x2x50</td>
+        <td>~2.2x2.2x59<br>~2.2x2.2x49</td>
         <td>3 volumes, 231 μm<sup>3</sup> in total (9.8 + 43.2 + 178.2)<br>683 synapses</td>
         <td><a href="https://bossdb.org/project/harris2015">bossdb</a><br><a href="https://huggingface.co/datasets/SynapseWeb/kh2015">huggingface</a></td>
         <td>every dendrite, axon, glial process and synapse traced within each volume</td>
@@ -336,7 +336,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>SNEMI3D (AC3/AC4)<br><i>2013</i></td>
         <td>mouse somatosensory cortex (Kasthuri15)<br><i>ATUM-SEM</i></td>
-        <td>6x6x30</td>
+        <td>3x3x30<br><i>labels: 6x6x30</i></td>
         <td>AC4 (train): 1024x1024x100 voxels (6.1x6.1x3 μm)<br>AC3: 1024x1024x256 voxels (6.1x6.1x7.7 μm)</td>
         <td><a href="https://snemi3d.grand-challenge.org/">grand-challenge</a><br><a href="https://zenodo.org/records/7142003">zenodo</a><br><a href="https://lichtman.rc.fas.harvard.edu/vast/AC3AC4Package.zip">AC3/AC4 (zip)</a></td>
         <td>dense neurites; the challenge test set is the first 100 sections of AC3, whose labels are public in the AC3/AC4 package and in EMNeuron, so check for leakage (the package numbers its EM images in the opposite order to its labels)</td>
@@ -371,7 +371,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>H01<br><i>2021</i></td>
         <td>human temporal cortex<br><i>ATUM-mSEM</i></td>
-        <td>8x8x33</td>
+        <td>4x4x33<br><i>labels: 8x8x33</i></td>
         <td>104 proofread neurons</td>
         <td><a href="https://h01-release.storage.googleapis.com/landing.html">google</a><br><a href="https://storage.googleapis.com/h01-release/data/20210601/proofread_104/skeletons/104_proofread_neurons_swc.zip">swc-zip</a></td>
         <td>proofread cells as segmentation, meshes and SWC skeletons with subcellular annotations; the ~150 million synapses of the release are automated predictions</td>
@@ -379,7 +379,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Witvliet connectomes<br><i>2021</i></td>
         <td><i>C. elegans</i> brain, birth to adulthood<br><i>ATUM-SEM, ssTEM</i></td>
-        <td>0.64&ndash;2 in-plane</td>
+        <td>0.64&ndash;2 in-plane, 30&ndash;50 axial</td>
         <td>8 connectomes (187&ndash;224 cells and 1,296&ndash;7,970 chemical synapses each)</td>
         <td><a href="https://github.com/zhenlab-ltri/NemaNode/tree/master/src/server/populate-db/raw-data">nemanode (tables)</a><br><a href="https://nemanode.org/">nemanode</a><br><a href="https://zenodo.org/records/5637219">zenodo (3D models)</a></td>
         <td>developmental connectivity tables of Witvliet <i>et al.</i> 2021</td>
@@ -438,7 +438,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Dense core vesicles<br><i>2026</i></td>
         <td>fly brain (FAFB); fly brain and nerve cord (BANC)<br><i>ssTEM, ssTEM (GridTape)</i></td>
-        <td>8x8x40<br>8x8x45</td>
+        <td>4x4x40<br>4x4x45<br><i>labels: 8x8x40, 8x8x45</i></td>
         <td>104 hand-labeled cutouts (FAFB: 46 cell body, 8 whole cell; BANC: 46 cell body, 4 whole cell)</td>
         <td><a href="https://doi.org/10.7910/DVN/AJTJKJ">dataverse</a><br><a href="https://github.com/htem/drosophila_dense_core_vesicles">github</a></td>
         <td>binary masks of vesicles (Azatian <i>et al.</i> 2026, preprint); ~437 million further vesicles are automatic detections</td>
@@ -478,7 +478,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Synapse178<br><i>2018</i></td>
         <td>mouse cortex<br><i>ATUM-SEM</i></td>
-        <td>~4x4x50</td>
+        <td>2x2x50<br><i>labels: 4x4x50</i></td>
         <td>1 stack of 3808x4288x178 voxels (~15.2x17.2x8.9 μm)<br>1,230 synapses</td>
         <td><a href="https://huggingface.co/datasets/JinyueGuo1998/Synapse178">huggingface</a></td>
         <td>synaptic junctions outlined by three annotators (Li <i>et al.</i> 2018); the hosted copy has half the published in-plane size</td>
@@ -489,15 +489,15 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>MitoEM 2.0<br><i>2026</i></td>
         <td>pancreas, brain, kidney, cell lines, fly spermatocytes and others (8 subsets)<br><i>FIB-SEM, ssSEM, SBEM</i></td>
-        <td>16x16x16<br>8x8x30</td>
+        <td>3&ndash;8 in-plane, 3.4&ndash;15 axial (FIB-SEM)<br>4&ndash;15 in-plane, 30&ndash;40 axial (others)<br><i>labels: 16x16x16, 8x8x30, 15x15x40</i></td>
         <td>49 volumes, 24.5 billion voxels, 13,032 mitochondria (November 2026 version)<br>45 volumes, 21.7 billion voxels (version used in the paper, whose table counts 8,114 mitochondria)</td>
         <td><a href="https://doi.org/10.5281/zenodo.17613832">zenodo</a><br><a href="https://doi.org/10.6019/S-BIAD2808">bioimage-archive</a><br><a href="https://github.com/pliu-ai/MitoEM2.0">github</a></td>
-        <td>hard cases (dense, hyperfused and thin mitochondria) with official splits (Liu <i>et al.</i> 2026); the link opens the newest version, the paper uses <a href="https://doi.org/10.5281/zenodo.20417683">zenodo.20417683</a></td>
+        <td>hard cases (dense, hyperfused and thin mitochondria) with official splits (Liu <i>et al.</i> 2026); the link opens the newest version, the paper uses <a href="https://doi.org/10.5281/zenodo.20417683">zenodo.20417683</a>; the Stem subset is labeled 8x8x30 in its files, but its source volume is 15x15x40</td>
     </tr>
     <tr>
         <td>MitoVerse<br><i>2026</i></td>
         <td>mouse, human, rat, monkey, zebrafish, fly and <i>C. elegans</i> (13 source sets)<br><i>FIB-SEM, ssSEM, ssTEM, SBEM</i></td>
-        <td>8&ndash;24 isotropic<br>8&ndash;15 in-plane, 24&ndash;50 axial</td>
+        <td>varies by source: 2&ndash;15 in-plane, 2&ndash;50 axial<br><i>labels: 8&ndash;24 isotropic; 8&ndash;15 in-plane, 24&ndash;50 axial</i></td>
         <td>212 volumes, ~38.6 billion voxels, 29,833 mitochondria</td>
         <td><a href="https://huggingface.co/datasets/pytc/MitoVerse">huggingface</a></td>
         <td>collected from public sets including MitoEM and CellMap, some converted from binary masks or proofread again; no paper</td>
@@ -513,7 +513,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>NucleoNet nuclei<br><i>2026</i></td>
         <td>human and mouse cancer cells, mouse lung tumor<br><i>array tomography, FIB-SEM</i></td>
-        <td>&ndash;</td>
+        <td>5x5x100, 10x10 (single sections)<br>18x18x18 (FIB-SEM, as released)</td>
         <td>1,236 nuclei in 10 single 2D images<br>2 FIB-SEM volumes with 1 nucleus each</td>
         <td><a href="https://www.ebi.ac.uk/biostudies/BioImages/studies/S-BIAD2822">bioimage-archive</a></td>
         <td>model predictions fully proofread by experts (Bhardwaj <i>et al.</i> 2026, preprint)</td>
@@ -521,7 +521,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Diatom organelles<br><i>2026</i></td>
         <td>diatoms (<i>Phaeodactylum tricornutum</i>, <i>Thalassiosira pseudonana</i>)<br><i>FIB-SEM</i></td>
-        <td>8x8x8 as acquired; the deposited stacks are coarser (voxel size not given)</td>
+        <td>8x8x8<br><i>labels: coarser, voxel size not given</i></td>
         <td>43 labeled single-cell stacks, ~1.04 billion voxels<br>(31 with chloroplasts, 15 of them also with vacuoles; 12 with chloroplasts and mitochondria)</td>
         <td><a href="https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD2407">bioimage-archive</a></td>
         <td>manually curated masks with pretrained models (Uwizeye <i>et al.</i> 2026)</td>
@@ -529,7 +529,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>BvEM<br><i>2025</i></td>
         <td>mouse, human and macaque cortex<br><i>autoTEM, mSEM, SBEM</i></td>
-        <td>256x256x1280<br>256x256x1056<br>176x176x240</td>
+        <td>4x4x40<br>4x4x33<br>11.24x11.24x30<br><i>labels: 256x256x1280, 256x256x1056, 176x176x240</i></td>
         <td>3 volumes, 29.4 billion labeled voxels<br>(1,317x914x799, 3,456x1,985x175 and 175x224x108 μm)</td>
         <td><a href="https://jia-wan.github.io/bvem">project</a><br><a href="https://huggingface.co/datasets/pytc/BvEM">huggingface</a><br><a href="https://bossdb.org/project/wan2024">bossdb</a></td>
         <td>cortical blood vessels in MICrONS, H01 and a macaque volume (TriSAM); mouse and human labeled on every fourth slice</td>
@@ -537,7 +537,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>CellMap<br><i>2024</i></td>
         <td>cultured cells, and tissues of mouse, human, fly and zebrafish (22 datasets)<br><i>FIB-SEM</i></td>
-        <td>2&ndash;4 (236 crops)<br>8&ndash;64 (53 crops)</td>
+        <td>2x2x2, 4x4x3.2&ndash;5.2, 8x8x8<br><i>labels: 2&ndash;4 (236 crops), 8&ndash;64 (53 crops)</i></td>
         <td>289 crops, 42.3 billion voxels, 48 organelle classes<br>(most often 200<sup>3</sup> or 400<sup>3</sup> voxels)</td>
         <td><a href="https://cellmapchallenge.janelia.org/">challenge</a><br><a href="https://doi.org/10.25378/janelia.c.7456966">data</a><br><a href="https://github.com/janelia-cellmap/cellmap-segmentation-challenge">github</a></td>
         <td>CellMap Segmentation Challenge; labels of 13 of the 16 test crops are withheld (the 3 mouse kidney ones have been public since August 2026)</td>
@@ -545,7 +545,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>CEM-MitoLab / MitoNet benchmarks<br><i>2023</i></td>
         <td>many tissues and cell lines<br><i>FIB-SEM (volumes), mixed EM (patches)</i></td>
-        <td>5&ndash;24 isotropic (volumes)</td>
+        <td>4x4x4, 5x5x5, 6x6x6 (3 of 6 volumes)<br>unknown (other 3, patches)<br><i>labels: 5&ndash;24 isotropic (volumes)</i></td>
         <td>21,860 patches with 135,285 mitochondria (2D)<br>6 volumes, 1.90 billion voxels (3D)</td>
         <td><a href="https://www.ebi.ac.uk/empiar/EMPIAR-11037/">EMPIAR-11037</a><br><a href="https://www.ebi.ac.uk/empiar/EMPIAR-10982/">EMPIAR-10982</a></td>
         <td>2D training set and six 3D benchmark volumes (<i>C. elegans</i>, fly brain, HeLa, muscle, salivary gland, Lucchi++) of Conrad <i>and</i> Narayan 2023</td>
@@ -553,7 +553,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>EMADS<br><i>2023</i></td>
         <td>fly adult brain (FAFB), neuronal cell bodies<br><i>ssTEM</i></td>
-        <td>16x16x40</td>
+        <td>4x4x40<br><i>labels: 16x16x40</i></td>
         <td>10 training blocks of 1836x1836x186 voxels (29.4x29.4x7.4 μm) with 204 labeled somas<br>2 fully labeled test blocks (~50 somas each)</td>
         <td><a href="https://github.com/liuxy1103/EMADS">github</a><br><a href="https://drive.google.com/drive/folders/1WLVaU3sGd8RQfwsBIBomZyNwl4m2D8pc">google-drive</a></td>
         <td>soma instances (Liu <i>et al.</i> 2023); ~20 somas are labeled per training block, the others are left unlabeled</td>
@@ -569,7 +569,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>NucMM<br><i>2021</i></td>
         <td>zebrafish whole brain (vEM); mouse cortex (micro-CT)<br><i>ssSEM, micro-CT <sup>not EM</sup></i></td>
-        <td>512x512x480<br>720x720x720</td>
+        <td>4x4x30<br>720x720x720 (micro-CT)<br><i>labels: 512x512x480, 720x720x720</i></td>
         <td>54 blocks of 64<sup>3</sup> voxels (33 μm per side, zebrafish)<br>8 blocks of 192<sup>3</sup> voxels (138 μm per side, mouse)</td>
         <td><a href="https://nucmm.grand-challenge.org/">grand-challenge</a><br><a href="https://huggingface.co/datasets/pytc/NucMM">huggingface</a></td>
         <td>nucleus instances; labels of the full volumes (~170,000 and ~7,000 nuclei) are withheld for testing</td>
@@ -593,15 +593,15 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>Lucchi++ / Kasthuri++<br><i>2020</i></td>
         <td>mouse hippocampal CA1; mouse somatosensory cortex<br><i>FIB-SEM, ATUM-SEM</i></td>
-        <td>5x5x5<br>6x6x30</td>
+        <td>5x5x5<br>3x3x30<br><i>labels: 5x5x5, 6x6x30</i></td>
         <td>2 blocks of 1024x768x165 voxels (Lucchi++)<br>1463x1613x85 and 1334x1553x75 voxels (Kasthuri++)</td>
         <td><a href="https://www.ebi.ac.uk/empiar/EMPIAR-10982/">EMPIAR-10982 (Lucchi++ test)</a><br><a href="https://huggingface.co/datasets/pytc/MitoVerse">huggingface (half resolution)</a><br><a href="https://sites.google.com/view/connectomics">project</a></td>
-        <td>re-annotated mitochondria benchmarks; the paper prints 3x3x30 for Kasthuri++, but the image size and the half-resolution copy (12x12x30) point to 6x6x30; the original download host is offline (December 2026)</td>
+        <td>re-annotated mitochondria benchmarks; the 6x6x30 of the Kasthuri++ labels is inferred from the image size and the half-resolution copy (12x12x30), the paper gives only 3x3x30; the original download host is offline (December 2026)</td>
     </tr>
     <tr>
         <td>UroCell<br><i>2020</i></td>
         <td>mouse urinary bladder (umbrella cells)<br><i>FIB-SEM</i></td>
-        <td>16x16x15</td>
+        <td>5.5x5.5x15<br><i>labels: 16x16x15</i></td>
         <td>5 blocks of 256<sup>3</sup> voxels (4.1x4.1x3.8 μm) with 287 mitochondria and with endolysosomes<br>4 blocks with 1,582 fusiform vesicles</td>
         <td><a href="https://github.com/MancaZerovnikMekuc/UroCell">github</a></td>
         <td>instance labels for mitochondria and vesicles, semantic labels for the others; Golgi labels are approximate, with precise versions for 2 blocks (&#381;erovnik Meku&#269; <i>et al.</i> 2020)</td>
@@ -628,7 +628,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>ConnectomeBench2<br><i>2026</i></td>
         <td>mouse, human, zebrafish and fly connectomes<br><i>mixed</i></td>
-        <td>&ndash;</td>
+        <td>4x4x40 (mouse, fly)<br>4x4x33 (human)<br>4x4x30 (zebrafish)</td>
         <td>716,485 decisions (284,416 proofreading edits + 432,069 generated controls)</td>
         <td><a href="https://huggingface.co/datasets/jeffbbrown2/ConnectomeBench2">huggingface</a><br><a href="https://github.com/timfarkas/ConnectomeBench2">github</a><br><a href="https://arxiv.org/abs/2606.21116">arxiv</a></td>
         <td>split and merge decisions with mesh and EM views (&gt;4.5 million images); NeurIPS 2026</td>
@@ -652,7 +652,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>ConnectomeBench<br><i>2025</i></td>
         <td>mouse visual cortex (MICrONS); fly brain (FlyWire)<br><i>autoTEM, ssTEM</i></td>
-        <td>&ndash;</td>
+        <td>4x4x40</td>
         <td>1,827 items (751 segment typing, 792 split and 284 merge errors)</td>
         <td><a href="https://huggingface.co/datasets/jeffbbrown2/ConnectomeBench">huggingface</a><br><a href="https://github.com/jffbrwn2/ConnectomeBench">github</a></td>
         <td>questions for (multimodal) LLMs with mesh renderings; NeurIPS 2025</td>
@@ -660,7 +660,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>EMDiffuse<br><i>2024</i></td>
         <td>mouse cortex; also liver, heart, bone marrow and HeLa cells<br><i>SEM (2D)</i></td>
-        <td>3.3 (cortex)</td>
+        <td>3.3x3.3, 6.6x6.6 (cortex)<br>4.4x4.4 (liver, heart, bone marrow)<br>2.1x2.1 (HeLa)</td>
         <td>355 denoising + 213 super-resolution image pairs (cortex)<br>118 denoising pairs (other samples)</td>
         <td><a href="https://zenodo.org/records/10205819">zenodo</a><br><a href="https://github.com/Luchixiang/EMDiffuse">github</a></td>
         <td>the same 2D fields at several dwell times and pixel sizes with a slow clean reference (Lu <i>et al.</i> 2024)</td>
@@ -671,7 +671,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>BrainEM<br><i>2026</i></td>
         <td>mouse, human, rat, fly, zebrafish (16 datasets)<br><i>mixed</i></td>
-        <td>varies; new set MC93 4x4x50</td>
+        <td>2&ndash;10 in-plane, 8&ndash;50 axial<br>new set MC93: 4x4x50<br><i>labels: 4&ndash;10 in-plane, 8&ndash;50 axial</i></td>
         <td>53 image and label volumes, the largest 4000x4000x400 voxels<br>new set MC93: 3990x3960x20 voxels of mouse V1</td>
         <td><a href="https://huggingface.co/datasets/kwinderic/BrainEM">huggingface</a><br><a href="https://github.com/kwinderic/BrainEM">github</a></td>
         <td>NeurIPS 2026; mostly repackages CREMI, SNEMI3D, AxonEM, FIB-25 and other sets above, so check for leakage</td>
@@ -679,7 +679,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>vEM-Bench<br><i>2026</i></td>
         <td>7 species (16 public sources)<br><i>mixed</i></td>
-        <td>varies</td>
+        <td>2&ndash;10 in-plane, 5&ndash;50 axial<br><i>labels: 4&ndash;512 in-plane, 5&ndash;480 axial</i></td>
         <td>235 tasks in the paper, 100 of them public (~29.7 GB)</td>
         <td><a href="https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench">huggingface</a><br><a href="https://github.com/fenglingbai/vEM-Bench">github</a></td>
         <td>segmentation and analysis tasks built from existing labeled sets such as CREMI, AxonEM, MitoEM and WASPSYN (Guo <i>et al.</i> 2026, preprint)</td>
@@ -687,7 +687,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
     <tr>
         <td>EMNeuron<br><i>2024</i></td>
         <td>zebra finch, zebrafish, mouse, rat, human, fly (16 sub-datasets)<br><i>mixed</i></td>
-        <td>6&ndash;9 in-plane<br>8&ndash;50 axial</td>
+        <td>2&ndash;10 in-plane, 8&ndash;50 axial<br><i>labels: 6&ndash;10 in-plane, 8&ndash;50 axial</i></td>
         <td>84 blocks, 3.06 billion labeled voxels</td>
         <td><a href="https://huggingface.co/datasets/yanchaoz/EMNeuron">huggingface</a></td>
         <td>SegNeuron (MICCAI 2024); repackages J0126, AxonEM, CREMI, FIB-25, SNEMI3D and other sets above, with AC3 in its training part, so check for leakage</td>
