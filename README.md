@@ -779,7 +779,7 @@ A curated list of **volume electron microscopy (vEM)** datasets, from benchmark 
 
 (including the private communication)
 * [Hao Zhai](https://github.com/JackieZhai)
-* [Liuyun Jiang](https://github.com/WillieBigHead)
+* [Liuyun Jiang](https://github.com/HeadLiuYun)
 * Xinghui Zhao
 * [Yanchao Zhang](https://github.com/Cristand)
 * [Jinyue Guo](https://github.com/fenglingbai)
